@@ -3,7 +3,7 @@
 A linguistic geography project mapping and predicting Isan dialect variants for **"twenty" (ยี่สิบ)** across river basins in Northeast Thailand using **QGIS** and **k-NN spatial interpolation**.
 
 ## Project Overview
-This project examines how geographic features—watershed boundaries and major road networks—relate to dialectal distribution and lexical shift across Northeast Thailand. It analyzes **4 spatial data layers** alongside **k-NN spatial interpolation** to evaluate natural isoglosses, highway-driven assimilation, and areas preserving older lexical forms.
+This project examines how geographic features—watershed boundaries and major road networks—relate to dialectal distribution and lexical shift across Northeast Thailand. It analyzes **4 spatial data layers** alongside **k-NN spatial interpolation** to evaluate dialect points, natural isoglosses, highway-driven assimilation, and areas preserving older lexical forms.
 
 ## Map Overview
 
