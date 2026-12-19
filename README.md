@@ -18,7 +18,7 @@ This repository summarizes the analytical pipeline and final spatial outputs acr
 ![Map_Overview](images/Map_Overview.jpeg)
 
 ## Data Note
-The raw dialectal dataset used in this project was provided for academic coursework and is not included in this repository. Only the resulting cartographic outputs, and methodology are shared here.
+The raw dialectal dataset used in this project was provided for academic coursework and is not included in this repository. Only the resulting cartographic outputs and methodology are shared here.
 
 ## Repository Structure
 ```text
