@@ -24,5 +24,5 @@ The raw dialectal dataset used in this project was provided for academic coursew
 ```text
 thai-dialect-spatial-mapping/
 ├── images/
-│   └── map_overview.jpg
+│   └── Map_Overview.jpg
 └── README.md
